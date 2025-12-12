@@ -1,0 +1,37 @@
+.sidebarRow{
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+}
+.sidebaricon{
+    color: black;
+    font-size: large;
+
+}
+
+.sidebartitle{
+    flex: 1;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.sidebarRow:hover{
+    background-color: lightgray;
+    cursor: pointer;
+}
+.sidebarRow:hover> .sidebaricon{
+    color: red;
+}
+.sidebarRow:hover>.sidebartitle{
+    font-weight: bold;
+}
+.sidebarRow.selected{
+    background-color: lightgray;
+}
+.sidebarRow.selected>.sidebaricon{
+    color: red;
+}
+.sidebarRow.selected>.sidebartitle{
+    font-weight: bold;
+}
